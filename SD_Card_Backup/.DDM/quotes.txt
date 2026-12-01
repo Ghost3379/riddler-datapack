@@ -1,0 +1,10 @@
+# ============================================================================
+# ENIGMA DATAPACK - RIDDLER QUOTES DATABASE (.DDM = Don't Delete Me)
+# Add one quote, riddle, or terminal readout per line.
+# Lines starting with # or ; are ignored.
+# ============================================================================
+;
+Can you defeat a mind such as mine?
+Hi diddle diddle. Time for a riddle!
+
+
